@@ -5,20 +5,19 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/tresajeevan49-eng
-/Student-Result-CI.git'
+                    url: 'https://github.com/tresajeevan49-eng/Student-Result-CI.git'
             }
         }
 
         stage('Install Dependencies') {
             steps {
-                bat 'py -m pip install pytest'
+                bat 'python -m pip install pytest'
             }
         }
 
         stage('Unit Testing') {
             steps {
-                bat 'py -m pytest -v'
+                bat 'python -m pytest -v'
             }
         }
     }
