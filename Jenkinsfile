@@ -17,7 +17,7 @@ pipeline {
 
         stage('Unit Testing') {
             steps {
-                bat ' " C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe" -m pytest --version'
+                bat ' "C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe" -m pytest -v'
             }
         }
     }
